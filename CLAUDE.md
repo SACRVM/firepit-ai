@@ -46,7 +46,7 @@ Breaking one is a regression even when the tests pass.
 
 1. **Libraries know no host.** `Firepit.Core`, `Firepit.Knowledge`,
    `Firepit.Process`, `Firepit.Adapters` and `Firepit.Mcp` target plain
-   `net10.0`. They must not reference the workspace, the daemon or any UI.
+   `net11.0`. They must not reference the workspace, the daemon or any UI.
    Compare paths through `PlatformText` and build them through
    `FirepitPaths`, never with hard-coded separators or case rules.
 2. **The workspace has no UI.** Whatever a shell would do goes through
@@ -108,7 +108,7 @@ Things that bit before:
 
 ## Code conventions
 
-- .NET 10, nullable enabled, warnings are errors, async by default.
+- .NET 11, nullable enabled, warnings are errors, async by default.
 - **The product is English. Every string.** That covers UI labels in the
   mod, tool descriptions, server instructions, log messages, exception
   text, docs and commit messages. The author works in German and sessions

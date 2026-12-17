@@ -52,7 +52,7 @@ the lines that must not be crossed. What Firepit is for is in
 **Invariants.**
 
 1. **Libraries know no host.** Core, Knowledge, Process, Adapters and Mcp
-   target plain `net10.0` and stay portable. Platform differences go
+   target plain `net11.0` and stay portable. Platform differences go
    through `PlatformText` (path comparison) and `FirepitPaths`.
 2. **The workspace has no UI.** Anything a shell would do (tabs, toasts,
    applying config to a session) goes through `ITabHost`. The daemon passes

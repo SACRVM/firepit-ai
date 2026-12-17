@@ -29,6 +29,9 @@ install -m 644 "$repo/packaging/systemd/firepit.service" "$units/firepit.service
 install -m 644 "$repo/packaging/systemd/firepit@.service" "$units/firepit@.service"
 systemctl --user daemon-reload
 systemctl --user enable firepit.service
+# A unit that crashed in a loop (a missing runtime, say) has hit its start
+# limit, and systemd refuses the restart until the failure is cleared.
+systemctl --user reset-failed firepit.service 2>/dev/null || true
 systemctl --user restart firepit.service
 
 sleep 2

@@ -88,7 +88,7 @@ Claude Code (desktop app, CLI): one session per project
 
 ## Install
 
-You need the .NET 10 SDK, a systemd user session and Claude Code. The
+You need the .NET 11 SDK, a systemd user session and Claude Code. The
 commands mod opens Konsole and Dolphin by default.
 
 ```bash

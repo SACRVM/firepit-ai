@@ -5,7 +5,7 @@
        MCP host serves. Lifted out of the WPF MainWindow (docs/LINUX.md M11);
        a shell, if one comes back, sits on top of it through ITabHost. -->
   <PropertyGroup>
-    <TargetFramework>net10.0</TargetFramework>
+    <TargetFramework>net11.0</TargetFramework>
   </PropertyGroup>
 
   <ItemGroup>
@@ -17,10 +17,10 @@
   </ItemGroup>
 
   <ItemGroup>
-    <PackageReference Include="Serilog" Version="4.2.0" />
+    <PackageReference Include="Serilog" Version="4.4.2" />
     <!-- Serilog→Microsoft.Extensions.Logging bridge: Firepit.Knowledge logs
          against ILogger and lands in the same sink. -->
-    <PackageReference Include="Serilog.Extensions.Logging" Version="10.0.0" />
+    <PackageReference Include="Serilog.Extensions.Logging" Version="11.0.1" />
   </ItemGroup>
 
   <ItemGroup>

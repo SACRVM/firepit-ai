@@ -7,6 +7,13 @@ Versioning follows SemVer; pre-1.0 minor bumps may include breaking changes.
 
 ### Changed
 
+- **.NET 11.** Every project targets `net11.0` and `global.json` pins the
+  11.0.1xx SDK; CachyOS no longer ships the .NET 10 runtime.
+  Microsoft.Data.Sqlite moves to 11.0.1 (SQLitePCLRaw 3.0.5, so the 2.1.12
+  override is gone), Serilog to 4.4.2 with its logging bridge at 11.0.1.
+  Microsoft.Extensions.Logging.Abstractions comes with the framework now and
+  is no longer referenced. The install script clears a failed unit before
+  restarting it, so an update after a crash loop starts the service.
 - **The plugin is called `firepit`** (`mods/firepit`), no longer
   `firepit-commands`: it carries skills now as well as the commands, inbox
   and artifacts. Reinstall it as `firepit@firepit`; trust and inbox modes are
